@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "肌记",
+    "name": "GymLog",
     "slug": "gymlog",
     "version": "0.1.0",
     "orientation": "portrait",
@@ -8,7 +8,11 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.shenli.gymlog"
+      "bundleIdentifier": "com.shenli.gymlog",
+      "infoPlist": {
+        "CFBundleDisplayName": "肌记",
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.shenli.gymlog"

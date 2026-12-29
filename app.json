@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "肌记",
+    "slug": "gymlog",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.shenli.gymlog"
+    },
+    "android": {
+      "package": "com.shenli.gymlog"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a62b5051-cb7d-42d2-93a0-ef5c86b45876"
+      }
+    },
+    "owner": "c-shen.li"
+  }
+}

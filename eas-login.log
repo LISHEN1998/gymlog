@@ -1,0 +1,4 @@
+Open https://expo.dev/oauth/device?user_code=RFTG-RJXZ
+Code: RFTG-RJXZ
+Ask the user to approve the login in their browser and send you any number shown.
+Then run eas login --device --non-interactive --resume b12667eb-392c-49aa-808b-cc49d78b489a, adding --match NUMBER_FROM_USER if they saw a number.

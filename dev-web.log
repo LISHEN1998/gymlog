@@ -1,0 +1,447 @@
+Starting project at C:\Users\c-shen.li\Desktop\log\gymlog
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+
+Logs for your project will appear below.
+Web Bundled 4687ms index.ts (276 modules)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 34ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 2424ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 26ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 151ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 34ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 493ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 62ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 122ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-31')] 
+
+Code: HomeScreen.tsx
+[0m [90m 48 |[39m
+ [90m 49 |[39m   useEffect(() [33m=>[39m {
+[31m[1m>[22m[39m[90m 50 |[39m     [36mconst[39m w [33m=[39m weights[selected][33m;[39m
+ [90m    |[39m                      [31m[1m^[22m[39m
+ [90m 51 |[39m     setWeightText(w [33m!=[39m [36mnull[39m [33m?[39m [33mString[39m(w) [33m:[39m [32m''[39m)[33m;[39m
+ [90m 52 |[39m   }[33m,[39m [selected[33m,[39m weights])[33m;[39m
+ [90m 53 |[39m[0m
+Call Stack
+  useEffect$argument_0 (src\screens\HomeScreen.tsx:50:22) 
+
+Code: App.tsx
+[0m [90m 129 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 130 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 131 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 132 |[39m           plan[33m=[39m{plan}
+ [90m 133 |[39m           settings[33m=[39m{settings}
+ [90m 134 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:131:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 169 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 170 |[39m                 ))}
+[31m[1m>[22m[39m[90m 171 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 172 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 173 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 174 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:171:25)
+  HomeScreen (src\screens\HomeScreen.tsx:153:38) 
+
+Code: App.tsx
+[0m [90m 129 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 130 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 131 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 132 |[39m           plan[33m=[39m{plan}
+ [90m 133 |[39m           settings[33m=[39m{settings}
+ [90m 134 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:131:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 169 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 170 |[39m                 ))}
+[31m[1m>[22m[39m[90m 171 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 172 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 173 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 174 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:171:25)
+  HomeScreen (src\screens\HomeScreen.tsx:153:38) 
+
+Code: App.tsx
+[0m [90m 129 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 130 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 131 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 132 |[39m           plan[33m=[39m{plan}
+ [90m 133 |[39m           settings[33m=[39m{settings}
+ [90m 134 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:131:9)
+ ERROR  SyntaxError: C:\Users\c-shen.li\Desktop\log\gymlog\src\screens\HomeScreen.tsx: Unexpected token, expected "}" (366:6)
+
+  364 |
+  365 | const styles = StyleSheet.create({
+> 366 |   root: { flex: 1, backgroundColor: colors.bg },
+      |       ^
+  367 |   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space(4) },
+  368 |   title: { fontSize: 28, fontWeight: '800', color: colors.text },
+  369 |   headerBtns: { flexDirection: 'row', gap: 8 },
+    at constructor (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:369:19)
+    at TypeScriptParserMixin.raise (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3450:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3470:16)
+    at TypeScriptParserMixin.expect (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3790:12)
+    at TypeScriptParserMixin.jsxParseExpressionContainer (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7441:10)
+    at TypeScriptParserMixin.jsxParseElementAt (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7515:36)
+    at TypeScriptParserMixin.jsxParseElement (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7553:17)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7563:19)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8087:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8072:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8052:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13930:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7889:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7894:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7871:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:14139:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7819:21)
+    at C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13841:39
+    at TypeScriptParserMixin.tryParse (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3816:20)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13841:18)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13762:19)
+    at C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7783:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9455:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7783:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9522:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8698:28)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8352:23)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7568:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8087:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8072:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8052:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13930:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7889:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7894:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7871:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:14139:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7819:21)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13852:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13762:19)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7767:23)
+    at C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7763:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9450:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7763:17)
+    at TypeScriptParserMixin.parseReturnStatement (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:10201:28)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9844:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13477:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9813:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9793:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:10376:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:10369:10)
+Web  ERROR  [TransformError: SyntaxError: C:\Users\c-shen.li\Desktop\log\gymlog\src\screens\HomeScreen.tsx: Unexpected token, expected "}" (366:6)
+
+  364 |
+  365 | const styles = StyleSheet.create({
+> 366 |   root: { flex: 1, backgroundColor: colors.bg },
+      |       ^
+  367 |   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space(4) },
+  368 |   title: { fontSize: 28, fontWeight: '800', color: colors.text },
+  369 |   headerBtns: { flexDirection: 'row', gap: 8 },]
+ ERROR  SyntaxError: C:\Users\c-shen.li\Desktop\log\gymlog\src\screens\HomeScreen.tsx: Unexpected token, expected "}" (366:6)
+
+  364 |
+  365 | const styles = StyleSheet.create({
+> 366 |   root: { flex: 1, backgroundColor: colors.bg },
+      |       ^
+  367 |   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space(4) },
+  368 |   title: { fontSize: 28, fontWeight: '800', color: colors.text },
+  369 |   headerBtns: { flexDirection: 'row', gap: 8 },
+    at constructor (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:369:19)
+    at TypeScriptParserMixin.raise (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3450:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3470:16)
+    at TypeScriptParserMixin.expect (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3790:12)
+    at TypeScriptParserMixin.jsxParseExpressionContainer (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7441:10)
+    at TypeScriptParserMixin.jsxParseElementAt (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7515:36)
+    at TypeScriptParserMixin.jsxParseElement (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7553:17)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7563:19)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8087:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8072:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8052:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13930:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7889:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7894:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7871:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:14139:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7819:21)
+    at C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13841:39
+    at TypeScriptParserMixin.tryParse (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:3816:20)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13841:18)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13762:19)
+    at C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7783:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9455:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7783:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9522:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8698:28)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8352:23)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7568:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8087:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8072:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:8052:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13930:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7889:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7894:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7871:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:14139:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7819:21)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13852:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13762:19)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7767:23)
+    at C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7763:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9450:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:7763:17)
+    at TypeScriptParserMixin.parseReturnStatement (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:10201:28)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9844:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:13477:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9813:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:9793:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:10376:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\c-shen.li\Desktop\log\gymlog\node_modules\@babel\parser\lib\index.js:10369:10)
+Web  ERROR  [TransformError: SyntaxError: C:\Users\c-shen.li\Desktop\log\gymlog\src\screens\HomeScreen.tsx: Unexpected token, expected "}" (366:6)
+
+  364 |
+  365 | const styles = StyleSheet.create({
+> 366 |   root: { flex: 1, backgroundColor: colors.bg },
+      |       ^
+  367 |   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: space(4) },
+  368 |   title: { fontSize: 28, fontWeight: '800', color: colors.text },
+  369 |   headerBtns: { flexDirection: 'row', gap: 8 },]
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 129 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 130 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 131 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 132 |[39m           plan[33m=[39m{plan}
+ [90m 133 |[39m           settings[33m=[39m{settings}
+ [90m 134 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:131:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 129 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 130 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 131 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 132 |[39m           plan[33m=[39m{plan}
+ [90m 133 |[39m           settings[33m=[39m{settings}
+ [90m 134 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:131:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 131 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 132 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 133 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 134 |[39m           plan[33m=[39m{plan}
+ [90m 135 |[39m           settings[33m=[39m{settings}
+ [90m 136 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:133:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 132 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 133 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 134 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 135 |[39m           plan[33m=[39m{plan}
+ [90m 136 |[39m           settings[33m=[39m{settings}
+ [90m 137 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:134:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 133 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 134 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 135 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 136 |[39m           plan[33m=[39m{plan}
+ [90m 137 |[39m           settings[33m=[39m{settings}
+ [90m 138 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:135:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 134 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 135 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 136 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 137 |[39m           plan[33m=[39m{plan}
+ [90m 138 |[39m           settings[33m=[39m{settings}
+ [90m 139 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:136:9)
+Web  WARN  An error occurred in the <HomeScreen> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading '2026-12-01')] 
+
+Code: HomeScreen.tsx
+[0m [90m 170 |[39m                   [33m<[39m[33m/[39m[33mText[39m[33m>[39m
+ [90m 171 |[39m                 ))}
+[31m[1m>[22m[39m[90m 172 |[39m                 {weights[date] [33m!=[39m [36mnull[39m [33m&&[39m (
+ [90m     |[39m                         [31m[1m^[22m[39m
+ [90m 173 |[39m                   [33m<[39m[33mPressable[39m
+ [90m 174 |[39m                     onPress[33m=[39m{() [33m=>[39m {
+ [90m 175 |[39m                       onSelect(date)[33m;[39m[0m
+Call Stack
+  monthGrid.map$argument_0 (src\screens\HomeScreen.tsx:172:25)
+  HomeScreen (src\screens\HomeScreen.tsx:154:38) 
+
+Code: App.tsx
+[0m [90m 135 |[39m       [33m<[39m[33mStatusBar[39m style[33m=[39m[32m"light"[39m [33m/[39m[33m>[39m
+ [90m 136 |[39m       {route[33m.[39mname [33m===[39m [32m'home'[39m [33m&&[39m (
+[31m[1m>[22m[39m[90m 137 |[39m         [33m<[39m[33mHomeScreen[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 138 |[39m           plan[33m=[39m{plan}
+ [90m 139 |[39m           settings[33m=[39m{settings}
+ [90m 140 |[39m           templates[33m=[39m{templates}[0m
+Call Stack
+  App (App.tsx:137:9)
+Web Bundled 60ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 34ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 423ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web Bundled 33ms index.ts (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

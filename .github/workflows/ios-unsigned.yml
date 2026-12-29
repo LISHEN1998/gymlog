@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -19,6 +19,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Show Xcode version
+        run: xcodebuild -version
 
       - name: Generate native iOS project
         run: npx expo prebuild --platform ios --no-install
@@ -52,7 +55,7 @@ jobs:
         if: failure()
         run: |
           echo "==== error lines ===="
-          grep -niE "error:|fatal|denied|no such file|not found|failed with|Unknown|unable" build.log | grep -viE "note:|-Werror" | tail -80
+          grep -niE "error:|fatal|denied|no such file|not found|failed with|Unknown|unable" build.log | grep -viE "note:|-Werror" | tail -40; echo "==== context ===="; grep -n -A 12 "Could not resolve package dependencies" build.log | head -40
           echo "==== tail ===="
           tail -60 build.log
 

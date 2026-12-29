@@ -46,7 +46,15 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
-            build 2>&1 | tee build.log | tail -80
+            build 2>&1 | tee build.log
+
+      - name: Print build errors
+        if: failure()
+        run: |
+          echo "==== error lines ===="
+          grep -niE "error:|fatal|denied|no such file|not found|failed with|Unknown|unable" build.log | grep -viE "note:|-Werror" | tail -80
+          echo "==== tail ===="
+          tail -60 build.log
 
       - name: Upload build log
         if: always()
